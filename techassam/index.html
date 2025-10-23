@@ -1,0 +1,1201 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="AI-generated website">
+      <meta name="theme-color" content="#ffffff">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="robots" content="index, follow">
+      
+      <!-- Performance optimization: Preload critical resources -->
+      <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+      <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" as="style">
+      
+      <!-- {headerScripts} -->
+
+      <!-- Core CSS -->
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+             colors: {
+                primary: {
+                  50: '#f8f8f8',
+                  100: '#e8e8e8',
+                  200: '#d3d3d3',
+                  300: '#a3a3a3',
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+                secondary: {
+                  50: '#f8f8f8',
+                  100: '#e8e8e8',
+                  200: '#d3d3d3',
+                  300: '#a3a3a3',
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+                accent: {
+                  50: '#f8f8f8',
+                  100: '#e8e8e8',
+                  200: '#d3d3d3',
+                  300: '#a3a3a3',
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+              },
+              fontFamily: {
+                sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                heading: ['Montserrat', 'Inter', 'system-ui', 'sans-serif'],
+              },
+              spacing: {
+                '18': '4.5rem',
+                '22': '5.5rem',
+                '30': '7.5rem',
+              },
+              maxWidth: {
+                '8xl': '88rem',
+                '9xl': '96rem',
+              },
+              animation: {
+                'fade-in': 'fadeIn 0.5s ease-in',
+                'fade-out': 'fadeOut 0.5s ease-out',
+                'slide-up': 'slideUp 0.5s ease-out',
+                'slide-down': 'slideDown 0.5s ease-out',
+                'slide-left': 'slideLeft 0.5s ease-out',
+                'slide-right': 'slideRight 0.5s ease-out',
+                'scale-in': 'scaleIn 0.5s ease-out',
+                'scale-out': 'scaleOut 0.5s ease-out',
+                'spin-slow': 'spin 3s linear infinite',
+                'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                'bounce-slow': 'bounce 3s infinite',
+                'float': 'float 3s ease-in-out infinite',
+              },
+              keyframes: {
+                fadeIn: {
+                  '0%': { opacity: '0' },
+                  '100%': { opacity: '1' },
+                },
+                fadeOut: {
+                  '0%': { opacity: '1' },
+                  '100%': { opacity: '0' },
+                },
+                slideUp: {
+                  '0%': { transform: 'translateY(20px)', opacity: '0' },
+                  '100%': { transform: 'translateY(0)', opacity: '1' },
+                },
+                slideDown: {
+                  '0%': { transform: 'translateY(-20px)', opacity: '0' },
+                  '100%': { transform: 'translateY(0)', opacity: '1' },
+                },
+                slideLeft: {
+                  '0%': { transform: 'translateX(20px)', opacity: '0' },
+                  '100%': { transform: 'translateX(0)', opacity: '1' },
+                },
+                slideRight: {
+                  '0%': { transform: 'translateX(-20px)', opacity: '0' },
+                  '100%': { transform: 'translateX(0)', opacity: '1' },
+                },
+                scaleIn: {
+                  '0%': { transform: 'scale(0.9)', opacity: '0' },
+                  '100%': { transform: 'scale(1)', opacity: '1' },
+                },
+                scaleOut: {
+                  '0%': { transform: 'scale(1.1)', opacity: '0' },
+                  '100%': { transform: 'scale(1)', opacity: '1' },
+                },
+                float: {
+                  '0%, 100%': { transform: 'translateY(0)' },
+                  '50%': { transform: 'translateY(-10px)' },
+                },
+              },
+              aspectRatio: {
+                'portrait': '3/4',
+                'landscape': '4/3',
+                'ultrawide': '21/9',
+              },
+            },
+          },
+          variants: {
+            extend: {
+              opacity: ['disabled'],
+              cursor: ['disabled'],
+              backgroundColor: ['active', 'disabled'],
+              textColor: ['active', 'disabled'],
+            },
+          },
+        }
+      </script>
+
+      <!-- Utilities and Components -->
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.3/cdn.min.js"></script>
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.45.1/apexcharts.min.js"></script>
+
+      <!-- Add Swiper CSS and JS -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      
+      <!-- Optimized Font Loading -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+      
+      <!-- Icons -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+            integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+      <!-- Base Styles -->
+      <style>
+
+      * {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* Webkit browsers like Chrome, Safari, newer Edge */
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+          width: 0px;
+        }
+        
+        ::-webkit-scrollbar-track {
+          background: #f1f1f1;
+          border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+          background: #888;
+          border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+          background: #666;
+        }
+
+        /* Remove tap highlight on mobile */
+        * {
+          -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Improve text rendering */
+        body {
+          text-rendering: optimizeLegibility;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Focus outline styles */
+        :focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 2px;
+        }
+
+        /* Print styles */
+        @media print {
+          .no-print {
+            display: none !important;
+          }
+          
+          a[href]:after {
+            content: " (" attr(href) ")";
+          }
+        }
+      </style>
+
+      <!-- Enhanced Image Handler -->
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const img = entry.target;
+                if (img.dataset.src) {
+                  const tempImage = new Image();
+                  tempImage.onload = () => {
+                    img.src = img.dataset.src;
+                    img.classList.remove('opacity-0');
+                    img.classList.add('opacity-100');
+                  };
+                  tempImage.src = img.dataset.src;
+                  img.removeAttribute('data-src');
+                  observer.unobserve(img);
+                }
+              }
+            });
+          }, {
+            rootMargin: '50px 0px',
+            threshold: 0.01
+          });
+
+          const loadImage = (img) => {
+            if ('loading' in HTMLImageElement.prototype) {
+              img.loading = 'lazy';
+            }
+            
+            img.classList.add('transition-opacity', 'duration-300', 'opacity-0');
+            
+            img.onerror = () => {
+              const width = img.getAttribute('width') || img.clientWidth || 300;
+              const height = img.getAttribute('height') || img.clientHeight || 200;
+              img.src = `https://placehold.co/${width}x${height}/DEDEDE/555555?text=Image+Unavailable`;
+              img.alt = 'Image unavailable';
+              img.classList.remove('opacity-0');
+              img.classList.add('opacity-100', 'error-image');
+            };
+
+            if (img.dataset.src) {
+              imageObserver.observe(img);
+            } else {
+              img.classList.remove('opacity-0');
+              img.classList.add('opacity-100');
+            }
+          };
+
+          document.querySelectorAll('img[data-src], img:not([data-src])').forEach(loadImage);
+
+          // Watch for dynamically added images
+          new MutationObserver((mutations) => {
+            mutations.forEach(mutation => {
+              mutation.addedNodes.forEach(node => {
+                if (node.nodeType === 1) {
+                  if (node.tagName === 'IMG') {
+                    loadImage(node);
+                  }
+                  node.querySelectorAll('img').forEach(loadImage);
+                }
+              });
+            });
+          }).observe(document.body, {
+            childList: true,
+            subtree: true
+          });
+        });
+
+        // Performance monitoring
+        if ('performance' in window && 'PerformanceObserver' in window) {
+          // Create performance observer
+          const observer = new PerformanceObserver((list) => {
+            const entries = list.getEntries();
+            entries.forEach((entry) => {
+              if (entry.entryType === 'largest-contentful-paint') {
+                // console.log(`LCP: ${entry.startTime}ms`);
+              }
+              if (entry.entryType === 'first-input') {
+                // console.log(`FID: ${entry.processingStart - entry.startTime}ms`);
+              }
+              if (entry.entryType === 'layout-shift') {
+                // console.log(`CLS: ${entry.value}`);
+              }
+            });
+          });
+
+          // Observe performance metrics
+          observer.observe({ entryTypes: ['largest-contentful-paint', 'first-input', 'layout-shift'] });
+
+          // Log basic performance metrics
+          window.addEventListener('load', () => {
+            const timing = performance.getEntriesByType('navigation')[0];
+            console.log({
+              'DNS Lookup': timing.domainLookupEnd - timing.domainLookupStart,
+              'TCP Connection': timing.connectEnd - timing.connectStart,
+              'DOM Content Loaded': timing.domContentLoadedEventEnd - timing.navigationStart,
+              'Page Load': timing.loadEventEnd - timing.navigationStart
+            });
+          });
+        }
+
+        // Handle offline/online status
+        window.addEventListener('online', () => {
+          document.body.classList.remove('offline');
+          console.log('Connection restored');
+        });
+        
+        window.addEventListener('offline', () => {
+          document.body.classList.add('offline');
+          console.log('Connection lost');
+        });
+      </script>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   </head>
+   <body class="antialiased text-gray-800 min-h-screen flex flex-col">
+      <!-- Skip to main content link for accessibility -->
+      <a href="#main-content" 
+         class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black">
+         Skip to main content
+      </a>
+
+      <!-- Header -->
+      <header class="relative z-50 bg-white dark:bg-gray-900">
+        <!-- Header content goes here -->
+      </header>
+
+      <!-- Main content area -->
+      <main id="main-content" class="flex-1 relative ">
+        <!-- Content will be injected here -->
+      </main>
+
+      <!-- {bodyScripts} -->
+
+   </body>
+</html><element id="970a91cc-b082-4ce6-836b-b7a52e21de47" data-section-id="970a91cc-b082-4ce6-836b-b7a52e21de47">
+
+
+                
+                <htmlcode id="el-s7e09c1r">
+<div id="root">
+  <nav id="navbar" class="fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" id="el-3g5tkd8r">
+      <div class="flex justify-between items-center h-20" id="el-2ujh8nt8">
+        <!-- Logo -->
+        <div class="flex-shrink-0" id="el-7v7bt9ks">
+          <a href="#hero" id="el-brjseh8q">
+            <img class="h-18 w-auto transition-opacity duration-300 opacity-100" src="techassamlogo.svg" alt="Tech Assam Logo" loading="lazy" id="el-bg3a08ss">
+          </a>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8" id="el-peklzyvg">
+          <a href="#hero" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-i3wvsrwd">Home</a>
+          <a href="#services" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-f65gllpu">Services</a>
+          <a href="#whyChooseUs" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-9ze92p77">Why Choose Us</a>
+          <a href="#howItWorks" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-gufb3lj2">How It Works</a>
+          <a href="#testimonials" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-dsns1pxm">Testimonials</a>
+          <a href="#serviceAreas" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-f63iy16s">Service Areas</a>
+          <a href="#contactForm" class="text-neutral-700 hover:text-blue-600 transition-colors" id="el-3m7kdjrr">Contact</a>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="hidden md:flex items-center space-x-2" id="el-ofgrgxq3">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Phone" class="w-6 h-6 transition-opacity duration-300 opacity-100" loading="lazy" id="el-nzn28cjx">
+          <a href="tel:18001215690" class="text-blue-600 font-semibold" id="el-vw3l6tmc">9678945949</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <div class="md:hidden" id="el-p1ifk7c4">
+          <button id="menu-btn" class="mobile-menu-button p-2 rounded-md hover:bg-gray-100 focus:outline-none">
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="el-7p7powhg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" id="el-jc29nytv"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3" id="el-l9m7yf5k">
+        <a href="#hero" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-jui8bv0p">Home</a>
+        <a href="#services" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-u70lhdsc">Services</a>
+        <a href="#whyChooseUs" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-i77ei4ux">Why Choose Us</a>
+        <a href="#howItWorks" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-45g2wpgc">How It Works</a>
+        <a href="#testimonials" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-x25mdmx0">Testimonials</a>
+        <a href="#serviceAreas" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-5hru95y8">Service Areas</a>
+        <a href="#contactForm" class="block px-3 py-2 text-neutral-700 hover:bg-blue-50 hover:text-blue-600 rounded-md" id="el-jlolz1qg">Contact</a>
+        <div class="flex items-center px-3 py-2 space-x-2" id="el-5sybqjkm">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Phone" class="w-6 h-6 transition-opacity duration-300 opacity-100" loading="lazy" id="el-ld7071jb">
+          <a href="tel:18001215690" class="text-blue-600 font-semibold" id="el-v7nl5mja">9678945949</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+
+    // Close mobile menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+</div>
+</htmlcode>
+              
+              </element><element id="d2199762-8fed-4779-819d-b982509850ee" data-section-id="d2199762-8fed-4779-819d-b982509850ee">
+<br><br>
+<htmlCode>
+<div id="root">
+  <section id="hero" class="relative min-h-[70vh] flex items-center bg-neutral-900 overflow-hidden">
+    <img src="https://www.guwahaticityservice.co.in/assets/img/banner/banner-bg2.png" alt="Background" class="absolute inset-0 w-full h-full object-cover opacity-20">
+    
+    <div class="container mx-auto px-4 py-16 relative z-10">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="text-white space-y-6 animate__animated animate__fadeInLeft">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            Professional Home Appliances Repair Services in Guwahati
+          </h1>
+          <p class="text-lg text-gray-300">
+            Expert technicians for all your appliance repair needs - AC, Refrigerator, Washing Machine, and Geyser services
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#contactForm" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md transition-colors font-semibold">
+              Book Now
+            </a>
+            <a href="tel:18001215690" class="border border-white text-white px-8 py-3 rounded-md hover:bg-white hover:text-neutral-900 transition-colors font-semibold flex items-center gap-2">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Call" class="w-5 h-5">
+              9678945949
+            </a>
+          </div>
+        </div>
+
+        <div class="space-y-6 animate__animated animate__fadeInRight">
+          <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 space-y-4">
+            <h3 class="text-white text-xl font-semibold">Request Service</h3>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 bg-white/5 rounded-lg text-center hover:bg-white/20 transition-colors cursor-pointer">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic1.png" alt="Refrigerator" class="w-10 h-10 mx-auto mb-2">
+                <span class="text-white text-sm">Refrigerator Service</span>
+              </div>
+              <div class="p-4 bg-white/5 rounded-lg text-center hover:bg-white/20 transition-colors cursor-pointer">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic2.png" alt="Geyser" class="w-10 h-10 mx-auto mb-2">
+                <span class="text-white text-sm">Geyser Service</span>
+              </div>
+              <div class="p-4 bg-white/5 rounded-lg text-center hover:bg-white/20 transition-colors cursor-pointer">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic3.png" alt="AC" class="w-10 h-10 mx-auto mb-2">
+                <span class="text-white text-sm">AC Service</span>
+              </div>
+              <div class="p-4 bg-white/5 rounded-lg text-center hover:bg-white/20 transition-colors cursor-pointer">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic4.png" alt="Washing Machine" class="w-10 h-10 mx-auto mb-2">
+                <span class="text-white text-sm">Washing Machine</span>
+              </div>
+            </div>
+            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-md transition-colors">
+              <a href="#contactForm">Submit Request Now</a> 
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</htmlCode></element><element id="efc512c3-9ee5-4f23-b700-51803a1bd1c8" data-section-id="efc512c3-9ee5-4f23-b700-51803a1bd1c8">
+
+<htmlCode>
+<div id="root">
+  <section id="services" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16 animate__animated animate__fadeIn">
+        <h2 class="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Our Latest Services</h2>
+        <p class="text-neutral-600 max-w-2xl mx-auto">Expert Home Appliance Services in Guwahati</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Service 1 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden animate__animated animate__fadeInUp">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/service/ser1.jpg" alt="AC Installation" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic3.png" alt="AC Icon" class="w-10 h-10">
+              <h3 class="text-xl font-semibold text-neutral-900">AC Installation</h3>
+            </div>
+            <p class="text-neutral-600 mb-4">Professional AC installation services with expert technicians at your doorstep</p>
+            <a href="#contactForm" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">Book Now →</a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/service/ser2.jpg" alt="AC Repair" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic4.png" alt="Repair Icon" class="w-10 h-10">
+              <h3 class="text-xl font-semibold text-neutral-900">AC Repair</h3>
+            </div>
+            <p class="text-neutral-600 mb-4">Quick and reliable AC repair services for all brands and models</p>
+            <a href="#contactForm" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">Book Now →</a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/service/ser3.jpg" alt="Filter Replacement" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic7.png" alt="Filter Icon" class="w-10 h-10">
+              <h3 class="text-xl font-semibold text-neutral-900">Filter Replacement</h3>
+            </div>
+            <p class="text-neutral-600 mb-4">Professional AC filter replacement and maintenance services</p>
+            <a href="#contactForm" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">Book Now →</a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden animate__animated animate__fadeInUp" style="animation-delay: 0.6s;">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/service/ser4.jpg" alt="Commercial HVAC" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic8.png" alt="Commercial Icon" class="w-10 h-10">
+              <h3 class="text-xl font-semibold text-neutral-900">Commercial HVAC</h3>
+            </div>
+            <p class="text-neutral-600 mb-4">24/7 commercial HVAC services with professional customer support</p>
+            <a href="#contactForm" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="#contactForm" class="inline-flex items-center gap-2 bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-semibold">
+          View All Services
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+</htmlCode></element><element id="f2e8f887-cdc0-47ce-a38f-0d684170a79a" data-section-id="f2e8f887-cdc0-47ce-a38f-0d684170a79a">
+
+<htmlCode>
+<div id="root">
+  <section id="whyChooseUs" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="animate__animated animate__fadeInLeft">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/about/ab1.jpg" alt="About Us" class="rounded-lg shadow-xl w-full">
+        </div>
+
+        <div class="space-y-8 animate__animated animate__fadeInRight">
+          <div class="space-y-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-neutral-900">10 Years of Experience</h2>
+            <p class="text-neutral-600">Experience Quality Air Conditioning Service in Guwahati City India. Stay cool and comfortable year-round with our comprehensive air conditioning service.</p>
+          </div>
+
+          <div class="grid gap-6">
+            <!-- Feature 1 -->
+            <div class="flex gap-4 p-6 bg-gray-50 rounded-lg hover:shadow-md transition-shadow">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic15.png" alt="Expert Service" class="w-12 h-12">
+              <div>
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Expert Technicians</h3>
+                <p class="text-neutral-600">Our skilled professionals ensure top-quality service and repairs for all your appliances.</p>
+              </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="flex gap-4 p-6 bg-gray-50 rounded-lg hover:shadow-md transition-shadow">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic16.png" alt="24/7 Service" class="w-12 h-12">
+              <div>
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">24/7 Support</h3>
+                <p class="text-neutral-600">Round-the-clock emergency services to handle your urgent repair needs.</p>
+              </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="flex gap-4 p-6 bg-gray-50 rounded-lg hover:shadow-md transition-shadow">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic17.png" alt="Affordable" class="w-12 h-12">
+              <div>
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Affordable Pricing</h3>
+                <p class="text-neutral-600">Competitive rates with transparent pricing and no hidden charges.</p>
+              </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="flex gap-4 p-6 bg-gray-50 rounded-lg hover:shadow-md transition-shadow">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic18.png" alt="Warranty" class="w-12 h-12">
+              <div>
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Service Warranty</h3>
+                <p class="text-neutral-600">All our repairs come with service warranty for your peace of mind.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="#contactForm" class="bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-semibold">
+              Book Now
+            </a>
+            <a href="tel:18001215690" class="flex items-center gap-2 border border-blue-600 text-blue-600 px-8 py-3 rounded-md hover:bg-blue-50 transition-colors font-semibold">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Call" class="w-5 h-5">
+              Call Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</htmlCode></element><element id="6d0802d4-0bcf-4382-9337-7620d72a0c39" data-section-id="6d0802d4-0bcf-4382-9337-7620d72a0c39">
+
+<htmlCode>
+<div id="root">
+  <section id="howItWorks" class="py-20 bg-neutral-900 text-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16 animate__animated animate__fadeIn">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">How It Works</h2>
+        <p class="text-gray-300 max-w-2xl mx-auto">Simple steps to get your appliances repaired</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Step 1 -->
+        <div class="relative flex flex-col items-center text-center p-6 animate__animated animate__fadeInUp">
+          <div class="absolute -top-4 -left-4 w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-2xl font-bold">
+            1
+          </div>
+          <div class="mb-6 bg-white/10 p-6 rounded-full">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic1.png" alt="Book Service" class="w-16 h-16">
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Book Service</h3>
+          <p class="text-gray-300">Call us or book online for your appliance repair needs</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative flex flex-col items-center text-center p-6 animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+          <div class="absolute -top-4 -left-4 w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-2xl font-bold">
+            2
+          </div>
+          <div class="mb-6 bg-white/10 p-6 rounded-full">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic2.png" alt="Expert Visit" class="w-16 h-16">
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Expert Visit</h3>
+          <p class="text-gray-300">Our technician will visit your location for inspection</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative flex flex-col items-center text-center p-6 animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+          <div class="absolute -top-4 -left-4 w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-2xl font-bold">
+            3
+          </div>
+          <div class="mb-6 bg-white/10 p-6 rounded-full">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic3.png" alt="Problem Fixed" class="w-16 h-16">
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Problem Fixed</h3>
+          <p class="text-gray-300">Get your appliance repaired with warranty service</p>
+        </div>
+      </div>
+
+      <div class="mt-16 text-center">
+        <div class="inline-flex items-center gap-6 bg-white/10 p-6 rounded-lg animate__animated animate__fadeIn">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Call" class="w-12 h-12">
+          <div class="text-left">
+            <p class="text-gray-300">Call us now for quick service</p>
+            <a href="tel:18001215690" class="text-2xl font-bold hover:text-blue-400 transition-colors">9678945949</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</htmlCode></element><element id="852d384c-bf8b-430e-979d-6040b3b66633" data-section-id="852d384c-bf8b-430e-979d-6040b3b66633">
+
+<htmlCode>
+<div id="root">
+  <section id="testimonials" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16 animate__animated animate__fadeIn">
+        <h2 class="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">What Our Customers Say</h2>
+        <p class="text-neutral-600 max-w-2xl mx-auto">Trusted by thousands of customers in Guwahati</p>
+      </div>
+
+      <div class="relative">
+        <div class="testimonial-slider overflow-hidden">
+          <div class="swiper-wrapper">
+            <!-- Testimonial 1 -->
+            <div class="swiper-slide p-4">
+              <div class="bg-white rounded-lg p-8 shadow-lg">
+                <div class="flex items-center mb-6">
+                  <div class="flex-1">
+                    <h3 class="text-xl font-semibold text-neutral-900">Rahul Sharma</h3>
+                    <p class="text-neutral-600">Residential Customer</p>
+                  </div>
+                  <div class="flex text-yellow-400">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <p class="text-neutral-600">"Excellent service! The technician was very professional and fixed my AC issue promptly. Highly recommended!"</p>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="swiper-slide p-4">
+              <div class="bg-white rounded-lg p-8 shadow-lg">
+                <div class="flex items-center mb-6">
+                  <div class="flex-1">
+                    <h3 class="text-xl font-semibold text-neutral-900">Priya Patel</h3>
+                    <p class="text-neutral-600">Business Owner</p>
+                  </div>
+                  <div class="flex text-yellow-400">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <p class="text-neutral-600">"Regular maintenance service from them has kept our office ACs running efficiently. Great team and reliable service!"</p>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="swiper-slide p-4">
+              <div class="bg-white rounded-lg p-8 shadow-lg">
+                <div class="flex items-center mb-6">
+                  <div class="flex-1">
+                    <h3 class="text-xl font-semibold text-neutral-900">Amit Kumar</h3>
+                    <p class="text-neutral-600">Homeowner</p>
+                  </div>
+                  <div class="flex text-yellow-400">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <p class="text-neutral-600">"Quick response time and affordable pricing. They fixed my refrigerator the same day I called. Very satisfied!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Navigation buttons -->
+        <button class="absolute top-1/2 -left-4 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-lg hover:bg-blue-50 focus:outline-none prev-btn">
+          <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+        <button class="absolute top-1/2 -right-4 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-lg hover:bg-blue-50 focus:outline-none next-btn">
+          <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const slider = new Swiper('.testimonial-slider', {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      navigation: {
+        nextEl: '.next-btn',
+        prevEl: '.prev-btn',
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      },
+    });
+  </script>
+</div>
+</htmlCode></element><element id="4f615b4b-43ea-4e92-a4b2-c0eb772703b2" data-section-id="4f615b4b-43ea-4e92-a4b2-c0eb772703b2">
+
+<htmlCode>
+<div id="root">
+  <section id="serviceAreas" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16 animate__animated animate__fadeIn">
+        <h2 class="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Service Areas in Guwahati</h2>
+        <p class="text-neutral-600 max-w-2xl mx-auto">We provide our services across all major areas in Guwahati</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Area 1 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic15.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Dispur</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• AC Repair & Service</li>
+            <li>• Refrigerator Service</li>
+            <li>• Washing Machine Repair</li>
+            <li>• Emergency Services Available</li>
+          </ul>
+        </div>
+
+        <!-- Area 2 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic16.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Ganeshguri</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• Same Day Service</li>
+            <li>• All Brands Support</li>
+            <li>• Geyser Installation</li>
+            <li>• Professional Team</li>
+          </ul>
+        </div>
+
+        <!-- Area 3 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic17.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Zoo Road</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• 24/7 Support</li>
+            <li>• Experienced Staff</li>
+            <li>• Quality Service</li>
+            <li>• Affordable Rates</li>
+          </ul>
+        </div>
+
+        <!-- Area 4 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic18.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Maligaon</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• Doorstep Service</li>
+            <li>• Quick Response</li>
+            <li>• Expert Solutions</li>
+            <li>• Service Warranty</li>
+          </ul>
+        </div>
+
+        <!-- Area 5 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic8.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Sixmile</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• Commercial Services</li>
+            <li>• Residential Support</li>
+            <li>• Regular Maintenance</li>
+            <li>• Emergency Repairs</li>
+          </ul>
+        </div>
+
+        <!-- Area 6 -->
+        <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+          <div class="flex items-center gap-4 mb-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic9.png" alt="Location" class="w-10 h-10">
+            <h3 class="text-xl font-semibold text-neutral-900">Chandmari</h3>
+          </div>
+          <ul class="space-y-2 text-neutral-600">
+            <li>• Complete Solutions</li>
+            <li>• Trained Technicians</li>
+            <li>• Modern Equipment</li>
+            <li>• Customer Satisfaction</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <div class="inline-flex items-center gap-4 bg-blue-50 px-6 py-4 rounded-lg animate__animated animate__fadeIn">
+          <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Call" class="w-8 h-8">
+          <div>
+            <p class="text-neutral-600">Call us for service in your area</p>
+            <a href="tel:18001215690" class="text-xl font-bold text-blue-600 hover:text-blue-700 transition-colors">9678945949</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</htmlCode></element><element id="7a51829f-abaa-433f-85b2-4ea0a221bea8" data-section-id="7a51829f-abaa-433f-85b2-4ea0a221bea8">
+
+<htmlCode>
+<div id="root">
+  <section id="contactForm" class="py-20 bg-neutral-900">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Contact Information -->
+        <div class="space-y-8 animate__animated animate__fadeInLeft">
+          <div class="text-white">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+            <p class="text-gray-300">Contact us for quick and reliable appliance repair services</p>
+          </div>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="bg-blue-600/20 p-3 rounded-lg">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic15.png" alt="Location" class="w-6 h-6">
+              </div>
+              <div class="text-white">
+                <h3 class="font-semibold mb-2">Office Address</h3>
+                <p class="text-gray-300">781022, Mahapurush Madhabdev Path, Radha Nagar, Six Mile, Guwahati, Assam 781023, India, Gauhati, Assam(781022, Mahapurush Madhabdev Path, Radha Nagar, Six Mile, Guwahati, Assam 781023, India, Gauhati, Assam)</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="bg-blue-600/20 p-3 rounded-lg">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Phone" class="w-6 h-6">
+              </div>
+              <div class="text-white">
+                <h3 class="font-semibold mb-2">Call Us</h3>
+                <a href="tel:18001215690" class="text-gray-300 hover:text-blue-400 transition-colors">9678945949</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="bg-blue-600/20 p-3 rounded-lg">
+                <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic17.png" alt="Email" class="w-6 h-6">
+              </div>
+              <div class="text-white">
+                <h3 class="font-semibold mb-2">Email Us</h3>
+                <a href="mailto:techassamofficial@gmail.com" class="text-gray-300 hover:text-blue-400 transition-colors">techassamofficial@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="bg-white rounded-lg p-8 animate__animated animate__fadeInRight">
+          <form id="contactFormElement" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label for="name" class="block text-sm font-medium text-neutral-700 mb-2">Your Name</label>
+                <input type="text" id="name" name="name" required
+                  class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-neutral-700 mb-2">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required
+                  class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+              </div>
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-medium text-neutral-700 mb-2">Email Address</label>
+              <input type="email" id="email" name="email" required
+                class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+            </div>
+
+            <div>
+              <label for="service" class="block text-sm font-medium text-neutral-700 mb-2">Select Service</label>
+              <select id="service" name="service" required
+                class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+                <option value="">Choose a service</option>
+                <option value="ac">AC Service</option>
+                <option value="refrigerator">Refrigerator Service</option>
+                <option value="washing-machine">Washing Machine Service</option>
+                <option value="geyser">Geyser Service</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-medium text-neutral-700 mb-2">Message</label>
+              <textarea id="message" name="message" rows="4" required
+                class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 transition-colors font-semibold">
+              Submit Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('contactFormElement').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const formData = new FormData(this);
+      
+      fetch('submit_form.php', {
+          method: 'POST',
+          body: formData
+      })
+      .then(response => response.json())
+      .then(data => {
+          if (data.status === 'success') {
+              alert(data.message);
+              this.reset();
+          } else {
+              alert('Error: ' + data.message);
+          }
+      })
+      .catch(error => {
+          alert('Error: ' + error.message);
+      });
+    });
+  </script>
+</div>
+</htmlCode></element><element id="b3cd00df-0c45-4007-bdb4-a1874fff4296" data-section-id="b3cd00df-0c45-4007-bdb4-a1874fff4296">
+
+<htmlCode>
+<div id="root">
+  <footer id="footer" class="bg-neutral-900 text-white">
+    <div class="container mx-auto px-4">
+      <!-- Main Footer -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 py-12">
+        <!-- Company Info -->
+        <div class="space-y-6">
+          <div>
+            <img src="techassamlogo.svg" alt="Tech Assam" class="h-32">
+          </div>
+          <p class="text-gray-400">Professional home appliance repair and maintenance services in Guwahati. Trusted by thousands of customers.</p>
+          <div class="flex items-center gap-4">
+            <img src="https://www.guwahaticityservice.co.in/assets/img/icon/call.png" alt="Call" class="w-6 h-6">
+            <a href="tel:18001215690" class="text-blue-400 hover:text-blue-300 transition-colors">9678945949</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+          <ul class="space-y-4">
+            <li><a href="#hero" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+            <li><a href="#whyChooseUs" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#contactForm" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Our Services</h3>
+          <ul class="space-y-4">
+            <li class="text-gray-400">AC Repair & Service</li>
+            <li class="text-gray-400">Refrigerator Service</li>
+            <li class="text-gray-400">Washing Machine Repair</li>
+            <li class="text-gray-400">Geyser Installation</li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+          <ul class="space-y-4">
+            <li class="flex gap-3">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic15.png" alt="Location" class="w-6 h-6">
+              <span class="text-gray-400">781022, Mahapurush Madhabdev Path, Radha Nagar, Six Mile, Guwahati, Assam 781023, India, Gauhati, Assam(781022, Mahapurush Madhabdev Path, Radha Nagar, Six Mile, Guwahati, Assam 781023, India, Gauhati, Assam)</span>
+            </li>
+            <li class="flex gap-3">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic17.png" alt="Email" class="w-6 h-6">
+              <a href="mailto:techassamofficial@gmail.com" class="text-gray-400 hover:text-white transition-colors">techassamofficial@gmail.com</a>
+            </li>
+            <li class="flex gap-3">
+              <img src="https://www.guwahaticityservice.co.in/assets/img/icon/ic18.png" alt="Time" class="w-6 h-6">
+              <span class="text-gray-400">Mon-Sat: 10am - 9pm</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="border-t border-gray-800 py-6">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+          <div class="text-gray-400 text-center md:text-left">
+            © 2024 Guwahati City Service. All rights reserved.
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+            <span class="text-gray-600">|</span>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition-colors hidden">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+      </svg>
+    </button>
+  </footer>
+
+  <script>
+    const scrollToTopButton = document.getElementById('scrollToTop');
+
+    // Show/hide scroll to top button
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        scrollToTopButton.classList.remove('hidden');
+      } else {
+        scrollToTopButton.classList.add('hidden');
+      }
+    });
+
+    // Scroll to top functionality
+    scrollToTopButton.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+</div>
+</htmlCode></element>
+            <div id="page_complete">
+            <script>
+                console.log('Page complete');
+            </script>
+            </body>
+            </html>
+          
